@@ -1,0 +1,257 @@
+/* Base styles */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fdfdfd;
+  color: black; 
+  margin: 0;
+  padding: 0;
+}
+
+/* Dark mode background */
+.dark-mode {
+  background-color: #1a1a2e;
+  color: #e0e0e0; 
+}
+
+/* Header */
+header {
+  background-color: #6a0dad; 
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.title {
+  margin: 0;
+  margin-top: 20px;
+  font-size: 2em;
+  text-align: center;
+
+}
+
+/* Layout */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
+
+.left-column, .right-column {
+  flex: 1;
+  min-width: 300px;
+}
+
+/* Cards */
+.card, .profile-card {
+  background-color: lavender; 
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+/* Dark mode cards */
+.dark-mode .card,
+.dark-mode .profile-card {
+  background-color: #2a2a40; 
+  color: #e0e0e0; 
+}
+
+/* Profile image */
+.profile-img {
+  width: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+/* Text highlights */
+.highlight {
+  color: #6a0dad; 
+}
+
+.violet {
+  color: DarkViolet;
+}
+
+.red {
+  color: Crimson;
+}
+
+.job-title {
+  color: gray;
+  font-style: italic;
+}
+
+/* Dark mode overrides for accents */
+.dark-mode .highlight {
+  color: plum;
+}
+
+.dark-mode .violet {
+  color: violet;
+}
+
+.dark-mode .red {
+  color: lightcoral;
+}
+
+/* Lists */
+ul {
+  list-style-type: square;
+  margin: 10px 0 10px 20px;
+  padding: 0;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #eee;
+  font-weight: bold;
+  color: #333;
+}
+
+.dark-mode footer {
+  background-color: #1e1e1e;
+  color: #e0e0e0;
+}
+
+/* Buttons */
+button {
+  margin: 5px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  background-color: DarkMagenta;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: DarkViolet;
+}
+
+/* Form styling */
+form input[type="text"],
+form input[type="email"],
+form textarea {
+  width: 95%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  color: black; 
+}
+
+.dark-mode form input[type="text"],
+.dark-mode form input[type="email"],
+.dark-mode form textarea {
+  background-color: #1e1e1e;
+  color: #e0e0e0; 
+  border: 1px solid #555;
+}
+
+form input[type="submit"] {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  background-color: DarkMagenta;
+  color: white;
+  cursor: pointer;
+}
+
+form input[type="submit"]:hover {
+  background-color: DarkViolet;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+}
+
+h2 {
+  font-size: 28px;   
+}
+
+#Greeting {
+  font-size: 22px;
+  font-weight: bold; 
+}
+
+.subtext {
+  font-size: 18px;
+  font-style: italic; 
+}
+
+#currentDateTime {
+  font-size: 20px;
+  color: #9d8aa8; 
+}
+
+/* Navbar styles */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 18px;
+  background: linear-gradient(90deg, #6a0dad, #8b5cf6);
+  color: white;
+}
+
+.nav-left .brand {
+  font-weight: 700;
+  color: white;
+  text-decoration: none;
+  font-size: 1.05rem;
+  background-color: transparent;
+}
+
+.nav-links a {
+  margin: 0 8px;
+  color: white;
+  text-decoration: none;
+  padding: 6px 8px;
+  border-radius: 4px;
+}
+
+.nav-links a:hover {
+  background: rgba(255,255,255,0.12);
+}
+
+.nav-actions button {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.18);
+  color: white;
+  padding: 6px 8px;
+  border-radius: 4px;
+  margin-left: 6px;
+  cursor: pointer;
+}
+
+.nav-actions button:hover {
+  background: rgba(255,255,255,0.08);
+}
+
+/* Dark mode navbar */
+.dark-mode .navbar {
+  background: linear-gradient(90deg, #2b2b4a, #3b3b5a);
+}
+
+.dark-mode .nav-actions button {
+  border-color: rgba(224,224,224,0.12);
+  color: #e0e0e0;
+}
+
+/* Responsive navbar */
+@media screen and (max-width: 700px) {
+  .nav-links { display: none; }
+  .navbar { flex-wrap: wrap; }
+  .nav-actions { width: 100%; display: flex; justify-content: flex-end; margin-top: 8px; }
+}
+
